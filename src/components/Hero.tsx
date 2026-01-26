@@ -23,7 +23,7 @@ const Hero = ({ onBookClick }: HeroProps) => {
           alt="Elegant hair salon interior in Lagos with professional stylist working"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-background/90 via-background/70 to-background/40" />
+        <div className="absolute inset-0 bg-gradient-to-r from-background/60 via-background/50 to-background/5" />
       </div>
 
       {/* Content */}
@@ -35,7 +35,7 @@ const Hero = ({ onBookClick }: HeroProps) => {
             transition={{ duration: 0.8 }}
             className="text-sm md:text-base font-medium text-muted-foreground tracking-widest uppercase mb-4"
           >
-            Premium Hair Salon • Lagos, Nigeria
+            Premium Hair Salon • Owerri, Nigeria
           </motion.p>
 
           <motion.h1

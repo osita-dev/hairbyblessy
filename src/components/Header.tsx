@@ -50,7 +50,7 @@ const Header = ({ onBookClick }: HeaderProps) => {
             href="#"
             className="font-serif text-2xl md:text-3xl font-medium text-foreground tracking-tight"
           >
-            Elegance<span className="text-primary/70">.</span>
+            Hair By Blessy<span className="text-primary/70">.</span>
           </a>
 
           {/* Desktop Navigation */}

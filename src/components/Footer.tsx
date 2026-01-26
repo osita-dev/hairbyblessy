@@ -40,10 +40,10 @@ const Footer = () => {
               href="#"
               className="font-serif text-2xl font-medium tracking-tight inline-block mb-4"
             >
-              Elegance<span className="opacity-70">.</span>
+               Hair By Blessy<span className="opacity-70">.</span>
             </a>
             <p className="text-primary-foreground/80 leading-relaxed mb-6 max-w-sm">
-              Premium hair salon in Lagos, Nigeria. Where beauty meets care,
+              Premium hair salon in Owerri, Nigeria. Where beauty meets care,
               and every client leaves feeling confident and beautiful.
             </p>
             <div className="flex gap-4">
@@ -122,7 +122,7 @@ const Footer = () => {
               Mon-Fri 9AM-7PM • Sat 9AM-8PM • Sun 12PM-6PM
             </div>
             <div className="text-primary-foreground/70 text-sm">
-              123 Beauty Lane, Victoria Island, Lagos, Nigeria
+              123 Beauty Lane, Owerri, Nigeria
             </div>
           </div>
         </div>
@@ -130,9 +130,8 @@ const Footer = () => {
         {/* Copyright */}
         <div className="border-t border-primary-foreground/10 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-primary-foreground/60">
-            <p>© {currentYear} Elegance Hair Salon. All rights reserved.</p>
+            <p>© {currentYear} Hair By Blessy. All rights reserved.</p>
             <p className="flex items-center gap-1">
-              Made with <Heart className="w-4 h-4 text-salon-rose fill-salon-rose" /> in Lagos
             </p>
           </div>
         </div>

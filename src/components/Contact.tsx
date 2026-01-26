@@ -2,9 +2,9 @@ import { motion } from "framer-motion";
 import { MapPin, Phone, Clock, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const WHATSAPP_NUMBER = "2348012345678"; // Replace with actual
-const PHONE_NUMBER = "+234 801 234 5678"; // Replace with actual
-const ADDRESS = "123 Beauty Lane, Victoria Island, Lagos, Nigeria"; // Replace with actual
+const WHATSAPP_NUMBER = "2349124768617"; // Replace with actual
+const PHONE_NUMBER = "+2349124768617"; // Replace with actual
+const ADDRESS = "123 Beauty Lane, Owerri, Nigeria"; // Replace with actual
 
 const Contact = () => {
   const openWhatsApp = () => {
@@ -100,7 +100,7 @@ const Contact = () => {
             transition={{ duration: 0.8 }}
             className="aspect-[4/3] rounded-lg overflow-hidden bg-muted"
           >
-            <iframe
+            {/* <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.7289439599966!2d3.4226074!3d6.4280556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf53aec4dd92d%3A0x5e34fe6d8c0e0b9a!2sVictoria%20Island%2C%20Lagos!5e0!3m2!1sen!2sng!4v1699000000000!5m2!1sen!2sng"
               width="100%"
               height="100%"
@@ -109,7 +109,7 @@ const Contact = () => {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="Salon Location"
-            />
+            /> */}
           </motion.div>
         </div>
       </div>

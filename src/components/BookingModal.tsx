@@ -42,7 +42,7 @@ const services = [
   "Makeup",
 ];
 
-const WHATSAPP_NUMBER = "2348012345678"; // Replace with actual number
+const WHATSAPP_NUMBER = "2349124768617"; // Replace with actual number
 
 const BookingModal = ({ isOpen, onClose }: BookingModalProps) => {
   const [formData, setFormData] = useState({
