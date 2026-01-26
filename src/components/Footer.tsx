@@ -1,4 +1,4 @@
-import { Instagram, Facebook, Twitter, Heart } from "lucide-react";
+import { Instagram, Facebook, Twitter} from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
