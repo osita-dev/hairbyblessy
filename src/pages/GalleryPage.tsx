@@ -97,13 +97,13 @@ const GalleryPage = () => {
           <div className="flex items-center justify-between">
             <Link to="/" className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors">
               <ArrowLeft size={20} />
-              <span className="text-sm font-medium">Back to Home</span>
+              <span className="text-sm font-medium">Back </span>
             </Link>
             <Link
               to="/"
               className="font-serif text-2xl font-medium text-foreground tracking-tight"
             >
-              Elegance<span className="text-primary/70">.</span>
+              Hair By Blessy<span className="text-primary/70">.</span>
             </Link>
             <div className="w-24" />
           </div>
