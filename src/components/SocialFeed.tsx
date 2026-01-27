@@ -36,7 +36,7 @@ const SocialFeed = () => {
             Follow Us
           </p>
           <h2 className="font-serif text-3xl md:text-4xl lg:text-5xl font-medium text-foreground mb-4">
-            @elegancesalon
+            @hair.byblessy
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto mb-8">
             Stay inspired with our latest styles and transformations. Follow us
