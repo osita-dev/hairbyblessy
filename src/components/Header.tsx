@@ -37,11 +37,11 @@ const Header = ({ onBookClick }: HeaderProps) => {
 
   return (
     <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
-        isScrolled
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 mx-auto ${isScrolled
           ? "bg-background/95 backdrop-blur-md shadow-sm"
           : "bg-transparent"
-      }`}
+        }`}
+
     >
       <div className="salon-container">
         <nav className="flex items-center justify-between py-4 px-4">
