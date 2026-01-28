@@ -8,7 +8,7 @@ const TIKTOK_URL = "https://tiktok.com/@elegancesalon"; // Replace with actual
 // PASTE YOUR INSTAGRAM POST/REEL LINKS HERE
 // Example: "https://www.instagram.com/reel/ABC123/" or "https://www.instagram.com/p/XYZ789/"
 const instagramEmbeds = [
-  "https://www.instagram.com/reel/DDB献4ptvT3/", // Replace with your actual link
+  "https://www.instagram.com/reel/DUAlwRpCM8r/?igsh=MWJ0ZHI3dzF6ZzE2aA", // Replace with your actual link
   "https://www.instagram.com/reel/DDGAuHLt0cD/", // Replace with your actual link
   "https://www.instagram.com/reel/DDIrJrPNFzS/", // Replace with your actual link
   "https://www.instagram.com/reel/DDLg7cBN8Kd/", // Replace with your actual link
